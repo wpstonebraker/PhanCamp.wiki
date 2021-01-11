@@ -32,10 +32,12 @@ PhanCamp, a bandcamp clone, is a music service that lets artists upload their mu
 - when submitted, renders a list of results with corresponding thumbnail
 - list, when clicked, renders appropriate content
 
-### 6. Upload/Download (01.30.2021, 2 days)
+### 6. Upload/Download (01.29.2021, 1 days)
 - track listings have links to download a single track
 - album has a link to download entire album (below album art)
 - users can submit content to upload to the website
+
+### 7. Production README.md (01.29.2021, 0.15 days)
 
 ### BONUS - Purchase Songs
 - users can purchase tracks, adding them permanently to their account
