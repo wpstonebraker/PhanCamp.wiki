@@ -10,8 +10,10 @@
 | ```location```        | string  |                  |
 | ```genre```           | string  | dropdown         |
 
-* Index on username, email, & session_token
-* artist has_many albums
+* ```add_index``` on ```username```
+* ```add_index``` on ```email```
+* ```add_index``` on ```session_token```
+* ```user has_many albums```
 
 ## Albums table
 | column       | dataype | details            |
@@ -23,11 +25,11 @@
 | ```artist_id```    | integer | not null, unique   |
 | ```description```  | text    |                    |
 
-* Index on artist_id
+* ```add_index``` on ```artist_id```
 * price defaults to 0, displays as FREE
 * associated with users table through artist_id
-* album belongs_to an artist
-* album has_many tracks
+* ```album belongs_to an artist_id```
+* ```album has_many tracks```
 * associated album art through ActiveStorage
 
 ## Tracks table
@@ -36,5 +38,5 @@
 | ```track_name```  | string  | not null         |
 | ```album_id```    | integer | not null         |
 
-* Index on album_id
-* track belongs_to an album
+* ```add_index``` on ```album_id```
+* ```track belongs_to an album```
