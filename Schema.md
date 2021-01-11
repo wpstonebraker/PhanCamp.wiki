@@ -46,7 +46,7 @@
 |-------------|---------|------------------|
 | ```id```     | integer | not null, primary key |
 | ```track_name```  | string  | not null         |
-| ```track_no```    | integer | not null   |
+| ```track_num```    | integer | not null   |
 | ```album_id```    | integer | not null         |
 | ```created_at``` | datetime | not null |
 | ```updated_at ``` | datetime | not null |
