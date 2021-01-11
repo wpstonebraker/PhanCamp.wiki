@@ -1,6 +1,7 @@
 ## Users Table
 | column          | dataype | details          |
 |-----------------|---------|------------------|
+| ```id```     | integer | not null, primary key |
 | ```username```        | string  | not null, unique |
 | ```password_digest``` | string  | not null         |
 | ```session_token```   | string  | not null, unique |
@@ -20,6 +21,7 @@
 ## Albums table
 | column       | dataype | details            |
 |--------------|---------|--------------------|
+| ```id```     | integer | not null, primary key |
 | ```title```       | string  | not null           |
 | ```genre```       | string  | not null, dropdown |
 | ```release_date``` | date    | not null           |
@@ -37,6 +39,7 @@
 ## Tracks table
 | column      | dataype | details          |
 |-------------|---------|------------------|
+| ```id```     | integer | not null, primary key |
 | ```track_name```  | string  | not null         |
 | ```track_no```    | integer | not null
 | ```album_id```    | integer | not null         |
