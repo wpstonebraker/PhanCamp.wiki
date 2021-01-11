@@ -10,8 +10,8 @@
 | location        | string  |                  |
 | genre           | string  | dropdown         |
 
-Index on username & session_token
--artist has_many albums
+  -Index on username & session_token
+  -artist has_many albums
 
 ## Albums table
 | column       | dataype | details            |
@@ -23,10 +23,10 @@ Index on username & session_token
 | artist_id    | integer | not null, unique   |
 | description  | text    |                    |
 
--price defaults to 0, displays as FREE
--associated with users table through artist_id
--album belongs_to an artist
--album has_many tracks
+  -price defaults to 0, displays as FREE
+  -associated with users table through artist_id
+  -album belongs_to an artist
+  -album has_many tracks
 
 ## Tracks table
 | column      | dataype | details          |
@@ -34,4 +34,4 @@ Index on username & session_token
 | track_name  | string  | not null         |
 | album_id    | integer | not null         |
 
--track belongs_to an album
+  -track belongs_to an album
