@@ -30,6 +30,7 @@
 | ```price```        | integer | default 0          |
 | ```artist_id```    | integer | not null, unique   |
 | ```description```  | text    |                    |
+| ```credits``` | string | not null |
 | ```created_at``` | datetime | not null |
 | ```updated_at ``` | datetime | not null |
 
