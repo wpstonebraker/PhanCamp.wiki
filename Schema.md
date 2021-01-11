@@ -28,6 +28,7 @@
 * associated with users table through artist_id
 * album belongs_to an artist
 * album has_many tracks
+* associated album art through ActiveStorage
 
 ## Tracks table
 | column      | dataype | details          |
