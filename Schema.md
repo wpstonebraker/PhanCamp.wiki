@@ -10,9 +10,9 @@
 | ```location```        | string  |                  |
 | ```genre```           | string  | dropdown         |
 
-* ```add_index``` on ```username```
-* ```add_index``` on ```email```
-* ```add_index``` on ```session_token```
+* ```add_index``` on ```username, unique: true```
+* ```add_index``` on ```email, unique: true```
+* ```add_index``` on ```session_token, unique: true```
 * ```user has_many albums```
 
 ## Albums table
@@ -25,7 +25,7 @@
 | ```artist_id```    | integer | not null, unique   |
 | ```description```  | text    |                    |
 
-* ```add_index``` on ```artist_id```
+* ```add_index``` on ```artist_id, unique true```
 * price defaults to 0, displays as FREE
 * associated with users table through artist_id
 * ```album belongs_to an artist_id```
