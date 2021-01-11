@@ -5,6 +5,7 @@
 | ```password_digest``` | string  | not null         |
 | ```session_token```   | string  | not null, unique |
 | ```email```           | string  | not null, unique |
+| ```is_artist?```      | boolean | not null, default: false |
 | ```artist_name```     | string  |                  |
 | ```language```        | string  | dropdown         |
 | ```location```        | string  |                  |
@@ -13,6 +14,7 @@
 * ```add_index``` on ```username, unique: true```
 * ```add_index``` on ```email, unique: true```
 * ```add_index``` on ```session_token, unique: true```
+* ```add_index``` on ```artist_name```
 * ```user has_many albums```
 
 ## Albums table
@@ -36,6 +38,7 @@
 | column      | dataype | details          |
 |-------------|---------|------------------|
 | ```track_name```  | string  | not null         |
+| ```track_no```    | integer | not null
 | ```album_id```    | integer | not null         |
 
 * ```add_index``` on ```album_id```
