@@ -11,6 +11,8 @@
 | ```language```        | string  | dropdown         |
 | ```location```        | string  |                  |
 | ```genre```           | string  | dropdown         |
+| ```created_at``` | datetime | not null |
+| ```updated_at ``` | datetime | not null |
 
 * ```add_index``` on ```username, unique: true```
 * ```add_index``` on ```email, unique: true```
@@ -28,6 +30,8 @@
 | ```price```        | integer | default 0          |
 | ```artist_id```    | integer | not null, unique   |
 | ```description```  | text    |                    |
+| ```created_at``` | datetime | not null |
+| ```updated_at ``` | datetime | not null |
 
 * ```add_index``` on ```artist_id, unique true```
 * price defaults to 0, displays as FREE
@@ -41,8 +45,10 @@
 |-------------|---------|------------------|
 | ```id```     | integer | not null, primary key |
 | ```track_name```  | string  | not null         |
-| ```track_no```    | integer | not null
+| ```track_no```    | integer | not null   |
 | ```album_id```    | integer | not null         |
+| ```created_at``` | datetime | not null |
+| ```updated_at ``` | datetime | not null |
 
 * ```add_index``` on ```album_id```
 * ```track belongs_to an album```
