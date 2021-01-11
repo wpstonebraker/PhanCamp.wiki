@@ -1,0 +1,37 @@
+## Users Table
+| column          | dataype | details          |
+|-----------------|---------|------------------|
+| username        | string  | not null, unique |
+| password_digest | string  | not null         |
+| session_token   | string  | not null, unique |
+| email           | string  | not null, unique |
+| artist_name     | string  |                  |
+| language        | string  | dropdown         |
+| location        | string  |                  |
+| genre           | string  | dropdown         |
+
+Index on username & session_token
+-artist has_many albums
+
+## Albums table
+| column       | dataype | details            |
+|--------------|---------|--------------------|
+| title        | string  | not null           |
+| genre        | string  | not null, dropdown |
+| release_date | date    | not null           |
+| price        | integer | default 0          |
+| artist_id    | integer | not null, unique   |
+| description  | text    |                    |
+
+-price defaults to 0, displays as FREE
+-associated with users table through artist_id
+-album belongs_to an artist
+-album has_many tracks
+
+## Tracks table
+| column      | dataype | details          |
+|-------------|---------|------------------|
+| track_name  | string  | not null         |
+| album_id    | integer | not null         |
+
+-track belongs_to an album
