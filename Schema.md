@@ -1,8 +1,8 @@
 ## Users Table
 | column          | dataype | details          |
 |-----------------|---------|------------------|
-| ```username```  | string  | not null, unique |
-| password_digest | string  | not null         |
+| ```username```        | string  | not null, unique |
+| ```password_digest``` | string  | not null         |
 | session_token   | string  | not null, unique |
 | email           | string  | not null, unique |
 | artist_name     | string  |                  |
