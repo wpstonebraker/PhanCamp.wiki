@@ -3,12 +3,12 @@
 |-----------------|---------|------------------|
 | ```username```        | string  | not null, unique |
 | ```password_digest``` | string  | not null         |
-| session_token   | string  | not null, unique |
-| email           | string  | not null, unique |
-| artist_name     | string  |                  |
-| language        | string  | dropdown         |
-| location        | string  |                  |
-| genre           | string  | dropdown         |
+| ```session_token```   | string  | not null, unique |
+| ```email```           | string  | not null, unique |
+| ```artist_name```     | string  |                  |
+| ```language```        | string  | dropdown         |
+| ```location```        | string  |                  |
+| ```genre```           | string  | dropdown         |
 
 * Index on username, email, & session_token
 * artist has_many albums
@@ -16,12 +16,12 @@
 ## Albums table
 | column       | dataype | details            |
 |--------------|---------|--------------------|
-| title        | string  | not null           |
-| genre        | string  | not null, dropdown |
-| release_date | date    | not null           |
-| price        | integer | default 0          |
-| artist_id    | integer | not null, unique   |
-| description  | text    |                    |
+| ```title```       | string  | not null           |
+| ```genre```       | string  | not null, dropdown |
+| ```release_date``` | date    | not null           |
+| ```price```        | integer | default 0          |
+| ```artist_id```    | integer | not null, unique   |
+| ```description```  | text    |                    |
 
 * Index on artist_id
 * price defaults to 0, displays as FREE
@@ -33,8 +33,8 @@
 ## Tracks table
 | column      | dataype | details          |
 |-------------|---------|------------------|
-| track_name  | string  | not null         |
-| album_id    | integer | not null         |
+| ```track_name```  | string  | not null         |
+| ```album_id```    | integer | not null         |
 
 * Index on album_id
 * track belongs_to an album
