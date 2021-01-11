@@ -34,7 +34,7 @@
 | ```created_at``` | datetime | not null |
 | ```updated_at ``` | datetime | not null |
 
-* ```add_index``` on ```artist_id, unique true```
+* ```add_index``` on ```artist_id, unique: true```
 * price defaults to 0, displays as FREE
 * associated with users table through artist_id
 * ```album belongs_to an artist_id```
