@@ -11,6 +11,8 @@
 | ```language```        | string  | dropdown         |
 | ```location```        | string  |                  |
 | ```genre```           | string  | dropdown         |
+| ```about```  | text |  |
+| ```personal_url``` | url | |
 | ```created_at``` | datetime | not null |
 | ```updated_at ``` | datetime | not null |
 
@@ -31,6 +33,7 @@
 | ```artist_id```    | integer | not null, unique   |
 | ```description```  | text    |                    |
 | ```credits``` | string | not null |
+| ```is_live?``` | boolean | not null |
 | ```created_at``` | datetime | not null |
 | ```updated_at ``` | datetime | not null |
 
