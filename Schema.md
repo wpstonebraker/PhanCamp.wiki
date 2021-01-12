@@ -56,3 +56,12 @@
 
 * ```add_index``` on ```album_id```
 * ```track belongs_to an album```
+
+## Collections table
+| column   | dataype | details               |
+|----------|---------|-----------------------|
+| id       | integer | not null, primary key |
+| user_id  | integer | not null              |
+| track_id | integer | not null              |
+
+* joins ```users``` with purchased ```tracks```
