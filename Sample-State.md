@@ -32,7 +32,7 @@
 				title: "Sigma Oasis",
 				genre: "Rock",
 				release_date: "2020-04-02",
-				price: 9.99
+				price: 9.99,
 				artist_id: 4,
 				track_ids: [4,5,6],
 				credits: "Produced by Vance Powell...",
