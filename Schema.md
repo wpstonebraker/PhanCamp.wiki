@@ -8,7 +8,7 @@
 | ```email```           | string  | not null, unique |
 | ```is_artist?```      | boolean | not null, default: false |
 | ```artist_name```     | string  |                  |
-| ```language```        | string  | dropdown         |
+| ```language```        | string  | not null, dropdown         |
 | ```location```        | string  |                  |
 | ```genre```           | string  | dropdown         |
 | ```about```  | text |  |
