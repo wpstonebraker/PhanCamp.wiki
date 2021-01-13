@@ -14,6 +14,7 @@
 * `GET /api/users` - return all artists for search function
 * `GET /api/users/:id` - return a specific artist or users page
 * `POST /api/users` - sign up
+* `GET /api/users/:user_id/albums` - return all a specific artists albums
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
