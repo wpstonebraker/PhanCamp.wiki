@@ -1,12 +1,12 @@
 ## Users Table
-| column          | dataype | details          |
+| column          | datatype | details          |
 |-----------------|---------|------------------|
 | ```id```     | integer | not null, primary key |
 | ```username```        | string  | not null, unique |
 | ```password_digest``` | string  | not null         |
 | ```session_token```   | string  | not null, unique |
 | ```email```           | string  | not null, unique |
-| ```is_artist?```      | boolean | not null, default: false |
+| ```is_artist?```      | boolean | not null, default: true |
 | ```artist_name```     | string  |                  |
 | ```language```        | string  | not null, dropdown         |
 | ```location```        | string  |                  |
@@ -23,7 +23,7 @@
 * ```user has_many albums```
 
 ## Albums table
-| column       | dataype | details            |
+| column       | datatype | details            |
 |--------------|---------|--------------------|
 | ```id```     | integer | not null, primary key |
 | ```title```       | string  | not null           |
@@ -45,7 +45,7 @@
 * associated album art through ActiveStorage
 
 ## Tracks table
-| column      | dataype | details          |
+| column      | datatype | details          |
 |-------------|---------|------------------|
 | ```id```     | integer | not null, primary key |
 | ```track_name```  | string  | not null         |
@@ -58,8 +58,19 @@
 * ```add_index``` on ```album_id```
 * ```track belongs_to an album```
 
-## Collections table
-| column   | dataype | details               |
+### Genres table
+| column       | datatype | details               |
+|--------------|----------|-----------------------|
+| `id`         | integer  | not null, primary key |
+| `genre`      | string   | not null, unique      |
+| `created_at` | datetime | not null              |
+| `updated_at` | datetime | not null |
+
+### Genre-joins table
+
+
+## Collections table (Bonus)
+| column   | datatype | details               |
 |----------|---------|-----------------------|
 | id       | integer | not null, primary key |
 | user_id  | integer | not null              |
