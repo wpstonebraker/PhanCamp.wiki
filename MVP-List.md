@@ -20,7 +20,7 @@ PhanCamp, a bandcamp clone, is a music service that lets artists upload their mu
 - has space for song player
 - has a tab link on banner labeled `music` that renders all artists albums as thumbnails
 
-### 4. Song Player (01.25.2021, 3 days)
+### 4. Song Player (01.25.2021, 2 days)
 - does not auto play
 - defaults to first track on featured album
 - has a play button that when clicked displays:
@@ -34,7 +34,7 @@ PhanCamp, a bandcamp clone, is a music service that lets artists upload their mu
 - when submitted, renders a list of results with corresponding thumbnail
 - list, when clicked, renders appropriate content
 
-### 6. Upload/Download (01.29.2021, 1 days)
+### 6. Upload/Download (01.29.2021, 2 days)
 - track listings have links to download a single track
 - album has a link to download entire album (below album art)
 - users can submit content to upload to the website
