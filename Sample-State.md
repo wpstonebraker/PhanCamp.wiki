@@ -21,9 +21,9 @@
 			5: { // (Note to PM: this is a barebones user who has entered ONLY required info (not null))
 				id: 5,
 				username: "dad",
-				is_artist?: false,
+				is_artist?: true,
 				language: "English",
-				email: "bigred@phish.com",
+				email: "dad@phish.com",
 			}
 		},
 		albums: {
@@ -89,7 +89,6 @@
 		},
 		session: { currentUserId: 4 },
 		ui: {
-			modal: true/false,
 			currentSong: 3,
 			currentTime: 421,
 		},
