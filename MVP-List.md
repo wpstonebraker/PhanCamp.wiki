@@ -6,6 +6,7 @@ PhanCamp, a bandcamp clone, is a music service that lets artists upload their mu
 
 ### 2. New account creation, login, guest/demo login (01.21.2021, 2 days)
 - users can sign up for the site, and login and log out
+- invalid credentials on signup/signin will result in errors being rendered
 - a demo login to bypass signup procedure
 - users cannot upload music without first signing in
 
