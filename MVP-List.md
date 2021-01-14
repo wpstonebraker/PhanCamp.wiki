@@ -18,6 +18,7 @@ PhanCamp, a bandcamp clone, is a music service that lets artists upload their mu
   - release date
 - displays artist's other available albums as tiles on a sidebar
 - has space for song player
+- has a tab link on banner labeled `music` that renders all artists albums as thumbnails
 
 ### 4. Song Player (01.25.2021, 3 days)
 - does not auto play
