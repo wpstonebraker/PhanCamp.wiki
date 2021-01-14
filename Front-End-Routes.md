@@ -19,8 +19,6 @@
 - /user
     - `AccountInfo`
 
-- /artists
-
 - /artists/:artistId/albums/:albumId
 - /artists/:artistId (these two render the same view)
     - `Banner` - holds artists banner and links to albums
