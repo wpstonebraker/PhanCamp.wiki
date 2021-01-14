@@ -28,7 +28,7 @@ PhanCamp, a bandcamp clone, is a music service that lets artists upload their mu
   - track duration
 - on click, track list will play selected song
 
-### 5. Search (01.28.2021, 3 days)
+### 5. Search (01.27.2021, 2 days)
 - searches artist names, album names, and track names
 - displays most relevant result in a drop down as you type
 - when submitted, renders a list of results with corresponding thumbnail
