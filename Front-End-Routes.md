@@ -19,6 +19,8 @@
 - /user
     - `AccountInfo`
 
+- /artists
+
 - /artists/:artistId/albums/:albumId
 - /artists/:artistId (these two render the same view)
     - `Banner` - holds artists banner and links to albums
@@ -28,6 +30,11 @@
         - Download - downloads content
 
 - /artists/:artistId/albums
-    - `Banner` - holds artists banner and links to albums
+    - `ArtistBanner` - holds artists banner and links to albums
     - `SideBar` - artists picture and info
     - `Discog` - displays all album covers with titles as link to their show page
+
+- /genre/:genreId
+    - `GenreBanner` - holds genre banner as well as links to all genre items
+    - `TileIndex` - houses the tiles for different sections
+        - `TileItem` - displays content for tile, usually artwork, artist, genre, and description
