@@ -1,6 +1,7 @@
 # MVP List
 
 PhanCamp, a bandcamp clone, is a music service that lets artists upload their music, and allows fans to discover new music, stream music, and download music if they choose.
+### Starting Date (01.19.2021)
 
 ### 1. Hosting on Heroku (01.19.2021)
 
