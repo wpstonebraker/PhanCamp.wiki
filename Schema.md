@@ -21,6 +21,7 @@
 * ```add_index``` on ```session_token, unique: true```
 * ```add_index``` on ```artist_name```
 * ```user has_many albums```
+* `has_many genres, as: genreble`
 
 ## Albums table
 | column       | datatype | details            |
@@ -43,6 +44,7 @@
 * ```album belongs_to an artist_id```
 * ```album has_many tracks```
 * associated album art through ActiveStorage
+* `has_many genres, as: genreble`
 
 ## Tracks table
 | column      | datatype | details          |
@@ -57,23 +59,23 @@
 
 * ```add_index``` on ```album_id```
 * ```track belongs_to an album```
+* `has_many genres, as: genreble`
 
 ### Genres table
 | column       | datatype | details               |
 |--------------|----------|-----------------------|
 | `id`         | integer  | not null, primary key |
 | `genre`      | string   | not null, unique      |
+| `genreble`  | references | polymorphic: true |
 | `created_at` | datetime | not null              |
 | `updated_at` | datetime | not null |
-
-### Genre-joins table
 
 
 ## Collections table (Bonus)
 | column   | datatype | details               |
 |----------|---------|-----------------------|
-| id       | integer | not null, primary key |
-| user_id  | integer | not null              |
-| track_id | integer | not null              |
+| `id`     | integer | not null, primary key |
+| `user_id`  | integer | not null              |
+| track_id` | integer | not null              |
 
 * joins ```users``` with purchased ```tracks```
