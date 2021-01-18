@@ -78,62 +78,62 @@
 			}
 		},
 		genres: {
+                        4: {
+                                id: 4,
+                                name: "rock"
+                           },
+                        5: {
+                                id: 5,
+                                name: "jazz"
+                           },
+                        6: {
+                                id: 6,
+                                name: "live"
+                           }
+                },
+                genre_joins: {
+                        1: {
+                               id: 1,
+                               genre_id: 4,
+                genreable_id: 4,
+                generable_type: user,
+                },
+            },
+            2: {
+                id: 2,
+                genre_id: 5,
+                genreable_id: 4,
+                generable_type: user,
+                },
+            },
+            3: {
+                id: 3,
+                genre_id: 6,
+                genreable_id: 16,
+                generable_type: album,
+                },
+            },
             4: {
                 id: 4,
-                name: "rock"
+                genre_id: 5,
+                genreable_id: 15,
+                generable_type: album,
+                },
             },
             5: {
                 id: 5,
-                name: "jazz"
+                genre_id: 4,
+                genreable_id: 15,
+                generable_type: album,
+                },
             },
             6: {
-                id: 
-                name: "live"
-            }
-        },
-        genre_joins: {
-        1: {
-            id: 1,
-            genre_id: 4,
-            genreable_id: 4,
-            generable_type: user,
+                id: 6,
+                genre_id: 4,
+                genreable_id: 42,
+                generable_type: track,
+                },
             },
-        },
-        2: {
-            id: 2,
-            genre_id: 5,
-            genreable_id: 4,
-            generable_type: user,
-            },
-        },
-        3: {
-            id: 3,
-            genre_id: 6,
-            genreable_id: 16,
-            generable_type: album,
-            },
-        },
-        4: {
-            id: 4,
-            genre_id: 5,
-            genreable_id: 15,
-            generable_type: album,
-            },
-        },
-        5: {
-            id: 5,
-            genre_id: 4,
-            genreable_id: 15,
-            generable_type: album,
-            },
-        },
-        6: {
-            id: 6,
-            genre_id: 4,
-            genreable_id: 42,
-            generable_type: track,
-            },
-        },
 		session: { currentUserId: 4 },
 		ui: {
 			currentSong: 3,
