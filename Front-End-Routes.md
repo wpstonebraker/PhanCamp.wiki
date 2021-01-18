@@ -20,12 +20,17 @@
     - `AccountInfo`
 
 - /artists/:artistId/albums/:albumId
-- /artists/:artistId (these two render the same view)
     - `Banner` - holds artists banner and links to albums
     - `SideBar` - artists picture and info
     - `Detail` - displays featured album with info
         - MusicPlayer - plays music
         - Download - downloads content
+
+- /artists/:artistId
+    - `ArtistBanner` - holds artists banner and links to albums
+    - `SideBar` - artists picture and info
+    - `Discog` - displays all album covers with titles as link to their show page
+
 
 - /artists/:artistId/albums
     - `ArtistBanner` - holds artists banner and links to albums
