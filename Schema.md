@@ -73,9 +73,9 @@
 | column       | datatype | details               |
 |--------------|----------|-----------------------|
 | `id` | integer | not null, primary key |
-| `genre_id | integer | not null |
-| `generable_id | integer | not null |
-| `generable_type | string | not_null |
+| `genre_id` | integer | not null |
+| `generable_id` | integer | not null |
+| `generable_type` | string | not_null |
 | `created_at` | datetime | not null              |
 | `updated_at` | datetime | not null |
 
