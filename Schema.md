@@ -10,7 +10,6 @@
 | ```artist_name```     | string  |                  |
 | ```language```        | string  | not null, dropdown         |
 | ```location```        | string  |                  |
-| ```genre```           | string  | dropdown         |
 | ```about```  | text |  |
 | ```personal_url``` | url | |
 | ```created_at``` | datetime | not null |
@@ -28,7 +27,6 @@
 |--------------|---------|--------------------|
 | ```id```     | integer | not null, primary key |
 | ```title```       | string  | not null           |
-| ```genre```       | string  | not null, dropdown |
 | ```release_date``` | date    | not null           |
 | ```price```        | integer | default 0          |
 | ```artist_id```    | integer | not null, unique   |
