@@ -26,7 +26,7 @@
 |--------------|---------|--------------------|
 | ```id```     | integer | not null, primary key |
 | ```title```       | string  | not null           |
-| ```release_date``` | date    | not null           |
+| ```year``` | date    | not null           |
 | ```price```        | integer | default 0          |
 | ```artist_id```    | integer | not null, unique   |
 | ```description```  | text    |                    |
