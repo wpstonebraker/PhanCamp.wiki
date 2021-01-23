@@ -8,7 +8,6 @@
 | ```email```           | string  | not null, unique |
 | ```is_artist?```      | boolean | not null, default: true |
 | ```artist_name```     | string  |                  |
-| ```language```        | string  | not null, dropdown         |
 | ```location```        | string  |                  |
 | ```about```  | text |  |
 | ```personal_url``` | url | |
@@ -32,7 +31,6 @@
 | ```artist_id```    | integer | not null, unique   |
 | ```description```  | text    |                    |
 | ```credits``` | text | not null |
-| ```is_live?``` | boolean | not null |
 | ```created_at``` | datetime | not null |
 | ```updated_at ``` | datetime | not null |
 
